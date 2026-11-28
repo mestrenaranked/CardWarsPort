@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Fionna_intro_01
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 271
+    width: 91.75
+    height: 79
+  m_Offset: {x: 125.875015, y: 72.5}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 50
+  m_Pivot: {x: 1.8719348, y: 1.4177215}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    cfb1fbae68b8f1a44ad721fc5c2fab73: 21300004
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 2
+    texture: {fileID: 2800000, guid: 2d9230a2e314da2489ac5d3d78ea3886, type: 3}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 30
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 15
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 0e000d000c000b00090006000a0006000900080007000500060005000700040005000600030005000400000003000400010003000000020001000000
+    m_VertexData:
+      m_CurrentChannels: 9
+      m_VertexCount: 15
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 12
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 300
+      _typelessdata: 0cd73bc052b80ec0000000000000000000000000208543c08fc205c00000000000000000000000000cd73bc048e10ac000000000000000000000000034334bc085eb01c000000000000000000000000049e152c052b80ec0000000000000000000000000f72854c085eb01c000000000000000000000000053b856c048e10ac0000000000000000000000000010058c09a9909c0000000000000000000000000010058c0333303c00000000000000000000000000cd75bc052b80ec0000000000000000000000000a57055c052b80ec00000000000000000000000000cd75bc048e10ac0000000000000000000000000f828ccbf295c4fbf00000000000000000000000054b8cebf52b85ebf0000000000000000000000002185dbbf666626bf000000000000000000000000
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 271
+      width: 91.75
+      height: 79
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 50, y: 171.75002, z: 50, w: 383}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 2
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      m_CurrentChannels: 0
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape:
+  - - {x: -3.3150003, y: -2.07}
+    - {x: -3.3550003, y: -2.09}
+    - {x: -3.3550003, y: -2.25}
+    - {x: -2.9550002, y: -2.25}
+    - {x: -2.9550002, y: -2.21}
+    - {x: -3.0350003, y: -2.1499999}
+    - {x: -3.1950002, y: -2.07}
+  - - {x: 0.8249997, y: -2.25}
+    - {x: 0.5649997, y: -1.8499999}
+    - {x: 0.9049997, y: -1.63}
+    - {x: 1.1649997, y: -1.31}
+    - {x: 1.2849996, y: -0.93}
+    - {x: 1.5249996, y: -0.93}
+    - {x: 1.6649996, y: -0.96999997}
+    - {x: 2.3049996, y: -0.66999996}
+    - {x: 2.6849997, y: -0.47}
+    - {x: 3.0249996, y: -0.21}
+    - {x: 3.2249997, y: -0.19}
+    - {x: 3.4449997, y: -0.049999997}
+    - {x: 3.4449997, y: 0.11}
+    - {x: 3.3249996, y: 0.21}
+    - {x: 3.3249996, y: 0.42999998}
+    - {x: 3.2649996, y: 0.53}
+    - {x: 3.0049996, y: 0.53}
+    - {x: 2.8249996, y: 0.51}
+    - {x: 2.8849995, y: 0.65}
+    - {x: 2.6649997, y: 0.72999996}
+    - {x: 2.5849996, y: 0.66999996}
+    - {x: 2.3649995, y: 0.48999998}
+    - {x: 2.1249998, y: -0.01}
+    - {x: 1.4449997, y: -0.13}
+    - {x: 1.2649996, y: -0.19}
+    - {x: 0.80499965, y: 0.22999999}
+    - {x: 0.3449997, y: 0.42999998}
+    - {x: 0.004999695, y: 0.45}
+    - {x: 0.06499969, y: 0.61}
+    - {x: 0.044999693, y: 1.05}
+    - {x: -0.0750003, y: 1.37}
+    - {x: -0.3950003, y: 1.63}
+    - {x: -0.7350003, y: 1.8299999}
+    - {x: -0.7750003, y: 1.99}
+    - {x: -0.8350003, y: 2.1699998}
+    - {x: -0.91500026, y: 2.29}
+    - {x: -1.3550003, y: 2.29}
+    - {x: -1.4150003, y: 2.27}
+    - {x: -1.3350003, y: 2.01}
+    - {x: -1.2150003, y: 1.87}
+    - {x: -1.2750003, y: 1.67}
+    - {x: -1.4550003, y: 1.61}
+    - {x: -1.7350003, y: 1.4699999}
+    - {x: -1.8750002, y: 1.6899999}
+    - {x: -2.3550003, y: 2.1699998}
+    - {x: -2.5350003, y: 2.29}
+    - {x: -2.7550004, y: 2.29}
+    - {x: -2.8550003, y: 2.25}
+    - {x: -2.8550003, y: 2.03}
+    - {x: -2.7350001, y: 1.77}
+    - {x: -2.3950002, y: 1.4499999}
+    - {x: -1.9750003, y: 1.17}
+    - {x: -2.0750003, y: 0.96999997}
+    - {x: -2.0750003, y: 0.57}
+    - {x: -2.0550003, y: 0.21}
+    - {x: -2.3350003, y: 0.26999998}
+    - {x: -2.1550002, y: -0.11}
+    - {x: -2.0950003, y: -0.59}
+    - {x: -1.8950002, y: -0.84999996}
+    - {x: -1.7150003, y: -0.89}
+    - {x: -1.6750003, y: -0.83}
+    - {x: -1.7950003, y: -0.55}
+    - {x: -1.3350003, y: -0.19}
+    - {x: -1.5550003, y: -0.61}
+    - {x: -1.6150002, y: -0.89}
+    - {x: -1.9350003, y: -1.6899999}
+    - {x: -2.1350002, y: -1.75}
+    - {x: -2.6750002, y: -2.19}
+    - {x: -2.6150002, y: -2.25}
+    - {x: -1.7750002, y: -2.25}
+    - {x: -1.5750003, y: -2.07}
+    - {x: -1.2950003, y: -1.5699999}
+    - {x: -0.9550003, y: -2.25}
+  - - {x: -3.4350002, y: 2.29}
+    - {x: -3.4350002, y: 2.23}
+    - {x: -3.2150002, y: 2.23}
+    - {x: -3.1750002, y: 2.27}
+    - {x: -3.1750002, y: 2.29}

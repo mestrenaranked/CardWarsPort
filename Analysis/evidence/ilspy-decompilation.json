@@ -1,0 +1,11 @@
+{
+  "tool": "ILSpy ICSharpCode.Decompiler",
+  "toolVersion": "11.2.0.10050",
+  "languageVersion": "CSharp4",
+  "sourceSha256": "d3a7453dc44a6e8adcd604d3296bf0dec957f788460a734e6308dbe8c8c32ce2",
+  "destination": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy",
+  "csFiles": 1420,
+  "errors": [],
+  "compiled": false,
+  "limitation": "Decompiled source is not the original Unity project. Compilation and behavior require separate validation."
+}

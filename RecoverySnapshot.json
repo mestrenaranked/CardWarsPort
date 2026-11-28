@@ -1,0 +1,14 @@
+{
+  "targetRepository": "https://github.com/mestrenaranked/CardWars-Port",
+  "unityVersion": "2017.4.40f1",
+  "gameAssemblyCompiledByEditor": true,
+  "compilerErrorsObserved": [],
+  "updatedTexturesAtCheckpoint": 1964,
+  "exportedTextures": 2057,
+  "importComplete": false,
+  "playModeTested": false,
+  "androidBuildTested": false,
+  "analysisFilesCopied": 135,
+  "analysisBytesCopied": 86360996,
+  "gameFilesIntentionallyModifiedForGit": false
+}

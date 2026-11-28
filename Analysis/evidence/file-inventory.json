@@ -1,0 +1,2406 @@
+[
+  {
+    "path": "CardWars.exe",
+    "bytes": 650752
+  },
+  {
+    "path": "CardWars_Data/app.info",
+    "bytes": 20
+  },
+  {
+    "path": "CardWars_Data/boot.config",
+    "bytes": 44
+  },
+  {
+    "path": "CardWars_Data/globalgamemanagers",
+    "bytes": 5624988
+  },
+  {
+    "path": "CardWars_Data/globalgamemanagers.assets",
+    "bytes": 98964664
+  },
+  {
+    "path": "CardWars_Data/globalgamemanagers.assets.resS",
+    "bytes": 2169595824
+  },
+  {
+    "path": "CardWars_Data/globalgamemanagers.resource",
+    "bytes": 18575872
+  },
+  {
+    "path": "CardWars_Data/level0",
+    "bytes": 11716
+  },
+  {
+    "path": "CardWars_Data/level1",
+    "bytes": 4880
+  },
+  {
+    "path": "CardWars_Data/level10",
+    "bytes": 453424
+  },
+  {
+    "path": "CardWars_Data/level2",
+    "bytes": 1463140
+  },
+  {
+    "path": "CardWars_Data/level3",
+    "bytes": 34844
+  },
+  {
+    "path": "CardWars_Data/level4",
+    "bytes": 146436
+  },
+  {
+    "path": "CardWars_Data/level5",
+    "bytes": 11540
+  },
+  {
+    "path": "CardWars_Data/level6",
+    "bytes": 41484
+  },
+  {
+    "path": "CardWars_Data/level7",
+    "bytes": 919380
+  },
+  {
+    "path": "CardWars_Data/level8",
+    "bytes": 593740
+  },
+  {
+    "path": "CardWars_Data/level9",
+    "bytes": 6212
+  },
+  {
+    "path": "CardWars_Data/Managed/Assembly-CSharp.dll",
+    "bytes": 2376192
+  },
+  {
+    "path": "CardWars_Data/Managed/Boo.Lang.dll",
+    "bytes": 126976
+  },
+  {
+    "path": "CardWars_Data/Managed/Mono.Security.dll",
+    "bytes": 293376
+  },
+  {
+    "path": "CardWars_Data/Managed/mscorlib.dll",
+    "bytes": 2497024
+  },
+  {
+    "path": "CardWars_Data/Managed/System.Core.dll",
+    "bytes": 265728
+  },
+  {
+    "path": "CardWars_Data/Managed/System.dll",
+    "bytes": 1069568
+  },
+  {
+    "path": "CardWars_Data/Managed/System.Xml.dll",
+    "bytes": 1232384
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AccessibilityModule.dll",
+    "bytes": 6656
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AccessibilityModule.xml",
+    "bytes": 1231
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AIModule.dll",
+    "bytes": 30720
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AIModule.xml",
+    "bytes": 59638
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AnimationModule.dll",
+    "bytes": 73216
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AnimationModule.xml",
+    "bytes": 122285
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ARModule.dll",
+    "bytes": 20992
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ARModule.xml",
+    "bytes": 3009
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AssetBundleModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AssetBundleModule.xml",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AudioModule.dll",
+    "bytes": 46592
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.AudioModule.xml",
+    "bytes": 78809
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ClothModule.dll",
+    "bytes": 10240
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ClothModule.xml",
+    "bytes": 9935
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ClusterInputModule.dll",
+    "bytes": 5632
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ClusterInputModule.xml",
+    "bytes": 5274
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ClusterRendererModule.xml",
+    "bytes": 1003
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.CoreModule.dll",
+    "bytes": 680960
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.CoreModule.xml",
+    "bytes": 1458061
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.CrashReportingModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.CrashReportingModule.xml",
+    "bytes": 655
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.DirectorModule.dll",
+    "bytes": 7168
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.DirectorModule.xml",
+    "bytes": 7165
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.dll",
+    "bytes": 53248
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.GameCenterModule.dll",
+    "bytes": 22016
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.GameCenterModule.xml",
+    "bytes": 19303
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.GridModule.dll",
+    "bytes": 8704
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.GridModule.xml",
+    "bytes": 8627
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ImageConversionModule.dll",
+    "bytes": 5120
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ImageConversionModule.xml",
+    "bytes": 2328
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.IMGUIModule.dll",
+    "bytes": 137216
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.IMGUIModule.xml",
+    "bytes": 288176
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.InputModule.dll",
+    "bytes": 11264
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.InputModule.xml",
+    "bytes": 168
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.JSONSerializeModule.xml",
+    "bytes": 2515
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.Networking.dll",
+    "bytes": 255488
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ParticlesLegacyModule.dll",
+    "bytes": 12800
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ParticlesLegacyModule.xml",
+    "bytes": 12318
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+    "bytes": 103936
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ParticleSystemModule.xml",
+    "bytes": 164237
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.PerformanceReportingModule.xml",
+    "bytes": 592
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.Physics2DModule.dll",
+    "bytes": 72192
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.Physics2DModule.xml",
+    "bytes": 150171
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.PhysicsModule.dll",
+    "bytes": 62464
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.PhysicsModule.xml",
+    "bytes": 111390
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.ScreenCaptureModule.xml",
+    "bytes": 998
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+    "bytes": 15360
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SharedInternalsModule.xml",
+    "bytes": 178
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SpatialTracking.dll",
+    "bytes": 9216
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+    "bytes": 5632
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SpriteMaskModule.xml",
+    "bytes": 1722
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+    "bytes": 5632
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.SpriteShapeModule.xml",
+    "bytes": 7700
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.StandardEvents.dll",
+    "bytes": 32256
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.StyleSheetsModule.dll",
+    "bytes": 10752
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.StyleSheetsModule.xml",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TerrainModule.dll",
+    "bytes": 30208
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TerrainModule.xml",
+    "bytes": 31208
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+    "bytes": 4608
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TerrainPhysicsModule.xml",
+    "bytes": 492
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TextRenderingModule.dll",
+    "bytes": 22016
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TextRenderingModule.xml",
+    "bytes": 31175
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TilemapModule.dll",
+    "bytes": 18944
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.TilemapModule.xml",
+    "bytes": 39815
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.Timeline.dll",
+    "bytes": 89600
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UI.dll",
+    "bytes": 252416
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UIElementsModule.dll",
+    "bytes": 193536
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UIElementsModule.xml",
+    "bytes": 129170
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UIModule.dll",
+    "bytes": 17408
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UIModule.xml",
+    "bytes": 24389
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UNETModule.dll",
+    "bytes": 71680
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UNETModule.xml",
+    "bytes": 105236
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+    "bytes": 11776
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityAnalyticsModule.xml",
+    "bytes": 8964
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityConnectModule.dll",
+    "bytes": 8704
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityConnectModule.xml",
+    "bytes": 6725
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+    "bytes": 6144
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestAudioModule.xml",
+    "bytes": 4539
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+    "bytes": 35328
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestModule.xml",
+    "bytes": 51085
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+    "bytes": 5632
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestTextureModule.xml",
+    "bytes": 3322
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+    "bytes": 15360
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.UnityWebRequestWWWModule.xml",
+    "bytes": 19533
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.VehiclesModule.dll",
+    "bytes": 7680
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.VehiclesModule.xml",
+    "bytes": 6165
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.VideoModule.dll",
+    "bytes": 18944
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.VideoModule.xml",
+    "bytes": 26883
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.VRModule.dll",
+    "bytes": 23040
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.VRModule.xml",
+    "bytes": 27785
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.WebModule.dll",
+    "bytes": 27648
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.WebModule.xml",
+    "bytes": 166
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.WindModule.dll",
+    "bytes": 5120
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityEngine.WindModule.xml",
+    "bytes": 2148
+  },
+  {
+    "path": "CardWars_Data/Managed/UnityScript.Lang.dll",
+    "bytes": 13824
+  },
+  {
+    "path": "CardWars_Data/Mono/EmbedRuntime/mono.dll",
+    "bytes": 2633160
+  },
+  {
+    "path": "CardWars_Data/Mono/EmbedRuntime/MonoPosixHelper.dll",
+    "bytes": 113664
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/1.0/DefaultWsdlHelpGenerator.aspx",
+    "bytes": 58196
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/1.0/machine.config",
+    "bytes": 17258
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/2.0/Browsers/Compat.browser",
+    "bytes": 1605
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+    "bytes": 60453
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/2.0/machine.config",
+    "bytes": 27625
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/2.0/settings.map",
+    "bytes": 2618
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/2.0/web.config",
+    "bytes": 11686
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/browscap.ini",
+    "bytes": 311984
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/config",
+    "bytes": 1691
+  },
+  {
+    "path": "CardWars_Data/Mono/etc/mono/mconfig/config.xml",
+    "bytes": 25817
+  },
+  {
+    "path": "CardWars_Data/Resources/unity default resources",
+    "bytes": 3580984
+  },
+  {
+    "path": "CardWars_Data/Resources/unity_builtin_extra",
+    "bytes": 244556
+  },
+  {
+    "path": "CardWars_Data/resources.assets",
+    "bytes": 2023664
+  },
+  {
+    "path": "CardWars_Data/resources.assets.resS",
+    "bytes": 505967088
+  },
+  {
+    "path": "CardWars_Data/resources.resource",
+    "bytes": 1740064
+  },
+  {
+    "path": "CardWars_Data/sharedassets0.assets",
+    "bytes": 4504
+  },
+  {
+    "path": "CardWars_Data/sharedassets1.assets",
+    "bytes": 4132
+  },
+  {
+    "path": "CardWars_Data/sharedassets10.assets",
+    "bytes": 75084
+  },
+  {
+    "path": "CardWars_Data/sharedassets10.assets.resS",
+    "bytes": 4194304
+  },
+  {
+    "path": "CardWars_Data/sharedassets10.resource",
+    "bytes": 83872
+  },
+  {
+    "path": "CardWars_Data/sharedassets2.assets",
+    "bytes": 2763932
+  },
+  {
+    "path": "CardWars_Data/sharedassets2.assets.resS",
+    "bytes": 15177384
+  },
+  {
+    "path": "CardWars_Data/sharedassets2.resource",
+    "bytes": 1965760
+  },
+  {
+    "path": "CardWars_Data/sharedassets3.assets",
+    "bytes": 5860
+  },
+  {
+    "path": "CardWars_Data/sharedassets4.assets",
+    "bytes": 6076
+  },
+  {
+    "path": "CardWars_Data/sharedassets5.assets",
+    "bytes": 4648
+  },
+  {
+    "path": "CardWars_Data/sharedassets5.assets.resS",
+    "bytes": 1024
+  },
+  {
+    "path": "CardWars_Data/sharedassets6.assets",
+    "bytes": 4852
+  },
+  {
+    "path": "CardWars_Data/sharedassets7.assets",
+    "bytes": 353552
+  },
+  {
+    "path": "CardWars_Data/sharedassets7.assets.resS",
+    "bytes": 5989716
+  },
+  {
+    "path": "CardWars_Data/sharedassets7.resource",
+    "bytes": 15827968
+  },
+  {
+    "path": "CardWars_Data/sharedassets8.assets",
+    "bytes": 25688
+  },
+  {
+    "path": "CardWars_Data/sharedassets8.assets.resS",
+    "bytes": 4543828
+  },
+  {
+    "path": "CardWars_Data/sharedassets8.resource",
+    "bytes": 116064
+  },
+  {
+    "path": "CardWars_Data/sharedassets9.assets",
+    "bytes": 4308
+  },
+  {
+    "path": "CardWars_Data/sharedassets9.resource",
+    "bytes": 283520
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Buildings.json",
+    "bytes": 11381
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_CalendarGift.json",
+    "bytes": 92321
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_CardBox.json",
+    "bytes": 910
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Cards.json",
+    "bytes": 4758
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Characters.json",
+    "bytes": 41449
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_CharacterVO.json",
+    "bytes": 841
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Cost.json",
+    "bytes": 721
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Creatures.json",
+    "bytes": 180915
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_DailyGift.json",
+    "bytes": 1448
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Decks.json",
+    "bytes": 2585913
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_DropProfile.json",
+    "bytes": 216006
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Dungeon.json",
+    "bytes": 964
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_DungeonGroupSchedule.json",
+    "bytes": 516
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_DungeonQuestList.json",
+    "bytes": 2311
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Dweeb.json",
+    "bytes": 5176
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_ElFisto.json",
+    "bytes": 1574
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Faction.json",
+    "bytes": 3144
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_FCMap.json",
+    "bytes": 2014
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_FloopActions.json",
+    "bytes": 103998
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Fusion.json",
+    "bytes": 51233
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_GachaSchedule.json",
+    "bytes": 13334
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_GachaWeights.json",
+    "bytes": 171531
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_IAP.json",
+    "bytes": 3414
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_InstructionLabel.json",
+    "bytes": 395
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_KeyRing.json",
+    "bytes": 195
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Leaders.json",
+    "bytes": 76507
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_LvUpScheme.json",
+    "bytes": 232
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Map.json",
+    "bytes": 1517
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_MP.json",
+    "bytes": 42
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Parameters.json",
+    "bytes": 1212
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Party.json",
+    "bytes": 1339
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_PlayerTourny.json",
+    "bytes": 723
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Quest.json",
+    "bytes": 370371
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_QuestConditions.json",
+    "bytes": 18252
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_QuestExtra.json",
+    "bytes": 11740
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_RankUp.json",
+    "bytes": 11371
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_RedeemSchedule.json",
+    "bytes": 239
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_RPS.json",
+    "bytes": 263
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Schedule.json",
+    "bytes": 1946
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_SideQuests.json",
+    "bytes": 10360
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Spells.json",
+    "bytes": 19685
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Tips.json",
+    "bytes": 7363
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Tournament.json",
+    "bytes": 86537
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_Tutorials.json",
+    "bytes": 234646
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Blueprints/db_VirtualGoods.json",
+    "bytes": 5927
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_Defeated.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_DweebDrink.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_Fidget.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_Happy.json",
+    "bytes": 456
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_Idle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_IntroP1.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_IntroP2.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_PlayRare.json",
+    "bytes": 460
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_PlayRareLastCard.json",
+    "bytes": 458
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Ash_Sad.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_Defeated.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_DweebDrink.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_Fidget.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_Happy.json",
+    "bytes": 399
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_Idle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_IntroP1.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_IntroP2.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_PlayCard.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_PlayRare.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_PlayRareLastCard.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BananaGuard_Sad.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BerryBones_CardIdle.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BerryBones_Defeated.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BerryBones_IntroP2.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BerryBones_PlayCard.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BerryBones_PlayRare.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Blumps_CardIdle.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Blumps_Defeated.json",
+    "bytes": 114
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Blumps_IntroP2.json",
+    "bytes": 226
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Blumps_PlayCard.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Blumps_PlayRare.json",
+    "bytes": 226
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_CardIdle.json",
+    "bytes": 456
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_Defeated.json",
+    "bytes": 515
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_DweebDrink.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_Fidget.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_Happy.json",
+    "bytes": 404
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_Idle.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_IntroP1.json",
+    "bytes": 343
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_IntroP2.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_PlayCard.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_PlayRare.json",
+    "bytes": 568
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_PlayRareLastCard.json",
+    "bytes": 570
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BMO_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BoneChill_CardIdle.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BoneChill_Defeated.json",
+    "bytes": 400
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BoneChill_IntroP2.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BoneChill_PlayCard.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/BoneChill_PlayRare.json",
+    "bytes": 339
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_Defeated.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_DweebDrink.json",
+    "bytes": 116
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_Happy.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_IntroP1.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_IntroP2.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_PlayCard.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_PlayRare.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Cake_Sad.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_CardIdle.json",
+    "bytes": 632
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_Defeated.json",
+    "bytes": 457
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_DweebDrink.json",
+    "bytes": 460
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_Fidget.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_Happy.json",
+    "bytes": 458
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_Idle.json",
+    "bytes": 633
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_IntroP1.json",
+    "bytes": 515
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_IntroP2.json",
+    "bytes": 514
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_LastCard.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_PlayCard.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_PlayRare.json",
+    "bytes": 513
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_PlayRareLastCard.json",
+    "bytes": 513
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/CinamonBunn_Sad.json",
+    "bytes": 622
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_Defeated.json",
+    "bytes": 517
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_DweebDrink.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_Happy.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_IntroP1.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_IntroP2.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_PlayRare.json",
+    "bytes": 456
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DonutGoon_Sad.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_Defeated.json",
+    "bytes": 343
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_DweebDrink.json",
+    "bytes": 289
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_Fedget.json",
+    "bytes": 121
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_Happy.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_Idle.json",
+    "bytes": 238
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_IntroP1.json",
+    "bytes": 341
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_IntroP2.json",
+    "bytes": 341
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_PlayRare.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_PlayRareLastCard.json",
+    "bytes": 343
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/DrDonut_Sad.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_CardIdle.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_Defeated.json",
+    "bytes": 403
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_DweebDrink.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_Fidget.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_Happy.json",
+    "bytes": 458
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_Idle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_IntroP1.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_IntroP2.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_PlayRare.json",
+    "bytes": 404
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_PlayRareLastCard.json",
+    "bytes": 401
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/EarlOfLemongrab_Sad.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_Defeated.json",
+    "bytes": 116
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_DweebDrink.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_Happy.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_IntroP1.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_IntroP2.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_PlayRare.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/ElFisto_Sad.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_Defeated.json",
+    "bytes": 339
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_DweebDrink.json",
+    "bytes": 281
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_Fidget.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_Happy.json",
+    "bytes": 400
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_IntroP1.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_IntroP2.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_LastCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_PlayCard.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_PlayRare.json",
+    "bytes": 457
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_PlayRareLastCard.json",
+    "bytes": 456
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Finn_Sad.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_Defeated.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_DweebDrink.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_Happy.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_IntroP1.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_IntroP2.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_PlayRare.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Fiona_Sad.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_Defeated.json",
+    "bytes": 397
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_DweebDrink.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_Fidget.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_Happy.json",
+    "bytes": 401
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_IntroP1.json",
+    "bytes": 396
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_IntroP2.json",
+    "bytes": 395
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_LastCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_PlayRare.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_PlayRareLastCard.json",
+    "bytes": 398
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/FlamePrincess_Sad.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_CardIdle.json",
+    "bytes": 229
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_Defeated.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_DweebDrink.json",
+    "bytes": 116
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_Fidget.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_Happy.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_Idle.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_IntroP1.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_IntroP2.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_LastCard.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_PlayCard.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_PlayRare.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_PlayRareLastCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Gunter_Sad.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_CardIdle.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_Defeated.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_DweebDrink.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_Fidget.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_Happy.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_IntroP1.json",
+    "bytes": 397
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_IntroP2.json",
+    "bytes": 397
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_LastCard.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_PlayRare.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_PlayRareLastCard.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/HunsonAbadeer_Sad.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_CardIdle.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_Defeated.json",
+    "bytes": 567
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_DweebDrink.json",
+    "bytes": 451
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_Fidget.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_Happy.json",
+    "bytes": 624
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_Idle.json",
+    "bytes": 114
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_IntroP1.json",
+    "bytes": 339
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_IntroP2.json",
+    "bytes": 338
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_LastCard.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_PlayCard.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_PlayRare.json",
+    "bytes": 512
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_PlayRareLastCard.json",
+    "bytes": 509
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceKing_Sad.json",
+    "bytes": 114
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_CardIdle.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_Defeated.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_DweebDrink.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_Happy.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_IntroP1.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_IntroP2.json",
+    "bytes": 169
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_PlayCard.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_PlayRare.json",
+    "bytes": 227
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/IceQueen_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_Defeated.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_DweebDrink.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_Fidget.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_Happy.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_Idle.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_IntroP1.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_IntroP2.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_LastCard.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_PlayRare.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_PlayRareLastCard.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Jake_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_Defeated.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_DweebDrink.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_Happy.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_IntroP1.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_IntroP2.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_PlayCard.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_PlayRare.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LordMonochromicorn_Sad.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_CardIdle.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_Defeated.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_DweebDrink.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_Happy.json",
+    "bytes": 116
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_IntroP1.json",
+    "bytes": 169
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_IntroP2.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_PlayRare.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpyMimic_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_Defeated.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_DweebDrink.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_Happy.json",
+    "bytes": 115
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_IntroP1.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_IntroP2.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_PlayCard.json",
+    "bytes": 59
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_PlayRare.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrince_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_CardIdle.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_Defeated.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_DweebDrink.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_Fidget.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_Happy.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_IntroP1.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_IntroP2.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_LastCard.json",
+    "bytes": 401
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_PlayCard.json",
+    "bytes": 400
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_PlayRare.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_PlayRareLastCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/LumpySpacePrincess_Sad.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_Defeated.json",
+    "bytes": 346
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_DweebDrink.json",
+    "bytes": 455
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_Fidget.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_Happy.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_Idle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_IntroP1.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_IntroP2.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_LastCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_PlayRare.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_PlayRareLastCard.json",
+    "bytes": 340
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MagicMan_Sad.json",
+    "bytes": 175
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_Defeated.json",
+    "bytes": 458
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_DweebDrink.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_Fidget.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_Happy.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_IntroP1.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_IntroP2.json",
+    "bytes": 343
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_PlayRare.json",
+    "bytes": 571
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_PlayRareLastCard.json",
+    "bytes": 570
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Marceline_Sad.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_CardIdle.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_Defeated.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_DweebDrink.json",
+    "bytes": 399
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_Happy.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_IntroP1.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_IntroP2.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_PlayRare.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/MarshallLee_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_CardIdle.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_Defeated.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_DweebDrink.json",
+    "bytes": 397
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_Fidget.json",
+    "bytes": 289
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_Happy.json",
+    "bytes": 401
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_IntroP1.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_IntroP2.json",
+    "bytes": 229
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_LastCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_PlayRare.json",
+    "bytes": 343
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_PlayRareLastCard.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PeppermintButler_Sad.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_CardIdle.json",
+    "bytes": 288
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_Defeated.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_DweebDrink.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_Happy.json",
+    "bytes": 460
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_IntroP1.json",
+    "bytes": 509
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_IntroP2.json",
+    "bytes": 453
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_PlayRare.json",
+    "bytes": 740
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrinceGumball_Sad.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_CardIdle.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_Defeated.json",
+    "bytes": 286
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_DweebDrink.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_Fidget.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_Happy.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_IntroP1.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_IntroP2.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_LastCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_PlayRare.json",
+    "bytes": 460
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_PlayRareLastCard.json",
+    "bytes": 461
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessBubblegum_Sad.json",
+    "bytes": 403
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_CardIdle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_Defeated.json",
+    "bytes": 397
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_DweebDrink.json",
+    "bytes": 228
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_Fidget.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_Happy.json",
+    "bytes": 231
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_IntroP1.json",
+    "bytes": 116
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_IntroP2.json",
+    "bytes": 116
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_LastCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_PlayCard.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_PlayRare.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_PlayRareLastCard.json",
+    "bytes": 402
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/PrincessCookie_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_CardIdle.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_Defeated.json",
+    "bytes": 346
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_DweebDrink.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_Fidget.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_Happy.json",
+    "bytes": 401
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_Idle.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_IntroP1.json",
+    "bytes": 285
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_IntroP2.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_LastCard.json",
+    "bytes": 174
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_PlayCard.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_PlayRare.json",
+    "bytes": 345
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_PlayRareLastCard.json",
+    "bytes": 343
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/RicardioHeartGuy_Sad.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Slumpy_CardIdle.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Slumpy_Defeated.json",
+    "bytes": 393
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Slumpy_IntroP2.json",
+    "bytes": 114
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Slumpy_PlayCard.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Slumpy_PlayRare.json",
+    "bytes": 225
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowBerry_CardIdle.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowBerry_Defeated.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowBerry_IntroP2.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowBerry_PlayCard.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowBerry_PlayRare.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowFist_CardIdle.json",
+    "bytes": 57
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowFist_Defeated.json",
+    "bytes": 509
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowFist_IntroP2.json",
+    "bytes": 115
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowFist_PlayCard.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowFist_PlayRare.json",
+    "bytes": 283
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowNut_CardIdle.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowNut_Defeated.json",
+    "bytes": 231
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowNut_IntroP2.json",
+    "bytes": 172
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowNut_PlayCard.json",
+    "bytes": 170
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/SnowNut_PlayRare.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Sprinkles_CardIdle.json",
+    "bytes": 396
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Sprinkles_Defeated.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Sprinkles_IntroP2.json",
+    "bytes": 173
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Sprinkles_PlayCard.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/Sprinkles_PlayRare.json",
+    "bytes": 342
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_CardIdle.json",
+    "bytes": 287
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_Defeated.json",
+    "bytes": 344
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_DweebDrink.json",
+    "bytes": 461
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_Happy.json",
+    "bytes": 284
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_IntroP1.json",
+    "bytes": 171
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_IntroP2.json",
+    "bytes": 114
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_PlayCard.json",
+    "bytes": 230
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_PlayRare.json",
+    "bytes": 341
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/CharacterFaceAnim/TreasureCat_Sad.json",
+    "bytes": 58
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/debugLogChannels.txt",
+    "bytes": 401
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Downloads/TestAsset01.json",
+    "bytes": 136
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/global_settings.json",
+    "bytes": 100
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/Information/News.json",
+    "bytes": 93
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/lastManifestEtag",
+    "bytes": 32
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/manifest.json",
+    "bytes": 10994
+  },
+  {
+    "path": "CardWars_Data/StreamingAssets/server_settings.json",
+    "bytes": 95
+  },
+  {
+    "path": "UnityPlayer.dll",
+    "bytes": 22362568
+  }
+]

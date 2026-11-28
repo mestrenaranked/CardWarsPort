@@ -1,0 +1,109 @@
+using UnityEngine;
+
+public class TutorialBattleRing : MonoBehaviour
+{
+	public GameObject bg;
+
+	public GameObject[] bars;
+
+	public GameObject[] labels;
+
+	public UIButtonTween showTween;
+
+	public UIButtonTween hideTween;
+
+	private Animation animToPlayWhilePaused;
+
+	private float animElapsed;
+
+	private float lastUpdateTime;
+
+	public void SetPhase(int phaseIndex)
+	{
+		Time.timeScale = 1f;
+	}
+
+	private void HideAllLabels()
+	{
+		GameObject[] array = labels;
+		GameObject[] array2 = array;
+		foreach (GameObject gameObject in array2)
+		{
+			if (gameObject != null)
+			{
+				gameObject.SetActive(false);
+			}
+		}
+	}
+
+	private void ShowLabel(int i)
+	{
+		if (i >= 0 && i < labels.Length && labels[i] != null)
+		{
+			labels[i].SetActive(true);
+		}
+		for (int j = 0; j < labels.Length; j++)
+		{
+			if (labels[j] != null && labels[j].activeInHierarchy)
+			{
+				EnableTweens(labels[j], j == i);
+			}
+		}
+	}
+
+	private void ShowBar(int i)
+	{
+		for (int j = 0; j < bars.Length; j++)
+		{
+			if (bars[j] != null)
+			{
+				bars[j].SetActive(j == i);
+				EnableTweens(bars[j], i > 0 && j == i);
+			}
+		}
+	}
+
+	private void EnableTweens(GameObject obj, bool enable)
+	{
+		if (!(obj != null))
+		{
+			return;
+		}
+		Component[] componentsInChildren = obj.GetComponentsInChildren(typeof(UITweener));
+		Component[] array = componentsInChildren;
+		Component[] array2 = array;
+		foreach (Component component in array2)
+		{
+			UITweener uITweener = component as UITweener;
+			if (uITweener != null)
+			{
+				uITweener.Play(true);
+				uITweener.Reset();
+				uITweener.enabled = enable;
+			}
+		}
+	}
+
+	private void Update()
+	{
+		if (!(animToPlayWhilePaused != null))
+		{
+			return;
+		}
+		float num = 0f;
+		if (lastUpdateTime > 0f)
+		{
+			num = Time.realtimeSinceStartup - lastUpdateTime;
+		}
+		lastUpdateTime = Time.realtimeSinceStartup;
+		foreach (AnimationState item in animToPlayWhilePaused)
+		{
+			if (item != null)
+			{
+				item.time = animElapsed;
+			}
+		}
+		animToPlayWhilePaused.Sample();
+		animElapsed += num;
+	}
+}

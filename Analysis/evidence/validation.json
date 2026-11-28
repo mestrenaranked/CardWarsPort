@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "45 blueprints: byte-for-byte equality and SHA-256 verified",
+    "13787 decoded CIL bodies; 30227 branch targets checked; no decoding failures",
+    "25 Unity files: object ranges and source hashes checked; 45 TextAssets verified",
+    "416 unique cards with resolved Portuguese names; all 488 ScriptName bindings resolve"
+  ],
+  "scope": "Static extraction integrity only. No original gameplay, Android build, REA execution, or behavioral equivalence tested."
+}

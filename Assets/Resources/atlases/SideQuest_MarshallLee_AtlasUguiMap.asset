@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: SideQuest_MarshallLee_AtlasUguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - SideQuest_MarshallLee_done
+    - SideQuest_MarshallLee_give
+    - SideQuest_MarshallLee_item
+    _values:
+    - {fileID: 21300000, guid: 3da468c6344a1574fa6ef137b413c53d, type: 2}
+    - {fileID: 21300000, guid: 892557f492d8e5a40b3148839614ae18, type: 2}
+    - {fileID: 21300000, guid: a0449041b37749f449561b1a0e32b4df, type: 2}
+    _newKey:

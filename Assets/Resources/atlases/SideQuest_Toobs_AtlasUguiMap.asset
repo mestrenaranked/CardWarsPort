@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: SideQuest_Toobs_AtlasUguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - SideQuest_Toobs_done
+    - SideQuest_Toobs_give
+    - SideQuest_Toobs_item
+    _values:
+    - {fileID: 21300000, guid: bbe96a62e6a4fe64c9ba284299fb3e56, type: 2}
+    - {fileID: 21300000, guid: 03127a087768d0d4ca6665417a803408, type: 2}
+    - {fileID: 21300000, guid: 25781bc93747b6d4e9278342dbe14a69, type: 2}
+    _newKey:

@@ -1,0 +1,78 @@
+{
+  "executed": true,
+  "version": "6.10.1",
+  "node": "26.13.1",
+  "reports": [
+    {
+      "folder": "rea-verified",
+      "operation": "inspect_managed_artifact",
+      "evidence_id": "ev_016b2663c7df9f7c47c1195386939fbf35529bffe4bd2a874d9d22dff1ac2670",
+      "sha256": "d3a7453dc44a6e8adcd604d3296bf0dec957f788460a734e6308dbe8c8c32ce2",
+      "coverage": {
+        "state": "complete",
+        "issues": []
+      },
+      "counts": {}
+    },
+    {
+      "folder": "rea-verified",
+      "operation": "inspect_managed_members",
+      "evidence_id": "ev_a3a3ea989c822d1bcad503587125b7a375e479a0b6170eb0b1e09bd519adb28d",
+      "sha256": "d3a7453dc44a6e8adcd604d3296bf0dec957f788460a734e6308dbe8c8c32ce2",
+      "coverage": {
+        "state": "partial",
+        "issues": [
+          {
+            "code": "resource-limit",
+            "scope": "metadata.representation",
+            "offset": 764703,
+            "detail": "Managed metadata exceeds max_metadata_representation_bytes=67108864 bytes. Increase max_metadata_representation_bytes on the next inspection (the issue's limit records the control), or select fewer type_names for member inspection. No REA restart is required; snapshot, transport and host memory limits are independent.",
+            "limit": {
+              "control_kind": "parameter",
+              "parameter": "max_metadata_representation_bytes",
+              "effective_value": 67108864,
+              "unit": "bytes",
+              "minimum": 1,
+              "maximum": 9007199254740991,
+              "default_value": 67108864,
+              "applies_at": "next_call"
+            }
+          }
+        ]
+      },
+      "counts": {
+        "types": 2112,
+        "fields": 0,
+        "methods": 0,
+        "call_edges": 0
+      }
+    },
+    {
+      "folder": "rea-core",
+      "operation": "inspect_managed_artifact",
+      "evidence_id": "ev_016b2663c7df9f7c47c1195386939fbf35529bffe4bd2a874d9d22dff1ac2670",
+      "sha256": "d3a7453dc44a6e8adcd604d3296bf0dec957f788460a734e6308dbe8c8c32ce2",
+      "coverage": {
+        "state": "complete",
+        "issues": []
+      },
+      "counts": {}
+    },
+    {
+      "folder": "rea-core",
+      "operation": "inspect_managed_members",
+      "evidence_id": "ev_deab311a52deb2d7ec1f92ffe49bb2f78b56f0ecfe32331efe9850faa1c88aeb",
+      "sha256": "d3a7453dc44a6e8adcd604d3296bf0dec957f788460a734e6308dbe8c8c32ce2",
+      "coverage": {
+        "state": "complete",
+        "issues": []
+      },
+      "counts": {
+        "types": 7,
+        "fields": 231,
+        "methods": 547,
+        "call_edges": 3150
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: CharacterIconAtlas02UguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - Portrait_BerryBones_Frame
+    - Portrait_BerryBones_Hero
+    - Portrait_BerryBones_Round
+    - Portrait_BoneChill_Frame
+    - Portrait_BoneChill_Hero
+    - Portrait_BoneChill_Round
+    - Portrait_BoneNut_Frame
+    - Portrait_BoneNut_Hero
+    - Portrait_BoneNut_Round
+    - Portrait_ElFistoA_Frame
+    - Portrait_ElFistoA_Hero
+    - Portrait_ElFistoA_Round
+    - Portrait_ElFistoB_Frame
+    - Portrait_ElFistoB_Hero
+    - Portrait_ElFistoB_Round
+    - Portrait_IceQueen_Frame
+    - Portrait_IceQueen_Hero
+    - Portrait_IceQueen_Round
+    - Portrait_LordMonochromicorn_Frame
+    - Portrait_LordMonochromicorn_Hero
+    - Portrait_LordMonochromicorn_Round
+    - Portrait_MarshallLee_Frame
+    - Portrait_MarshallLee_Hero
+    - Portrait_MarshallLee_Round
+    - Portrait_Mimic_Frame
+    - Portrait_Mimic_Hero
+    - Portrait_Mimic_Round
+    - Portrait_PrinceGumball_Frame
+    - Portrait_PrinceGumball_Hero
+    - Portrait_PrinceGumball_Round
+    - Portrait_SkeleLumps_Frame
+    - Portrait_SkeleLumps_Hero
+    - Portrait_SkeleLumps_Round
+    - Portrait_SnowBerry_Frame
+    - Portrait_SnowBerry_Hero
+    - Portrait_SnowBerry_Round
+    - Portrait_SnowJam_Frame
+    - Portrait_SnowJam_Hero
+    - Portrait_SnowJam_Round
+    - Portrait_SnowNut_Frame
+    - Portrait_SnowNut_Hero
+    - Portrait_SnowNut_Round
+    - Portrait_SnowSnow_Frame
+    - Portrait_SnowSnow_Hero
+    - Portrait_SnowSnow_Round
+    - Portrait_TreasureCat_Frame
+    - Portrait_TreasureCat_Hero
+    - Portrait_TreasureCat_Round
+    - Portrait_TreasureCat_RoundLocked
+    - QuestIcon_HeroBattle
+    - QuestIcon_HeroBattle_Unlocked
+    - QuestIcon_TCat
+    - QuestIcon_TCat_Unlocked
+    - Portrait_ValentineIceKing_Frame
+    - Portrait_ValentineIceKing_Hero
+    - Portrait_ValentineIceKing_Round
+    _values:
+    - {fileID: 21300000, guid: 37d2adbf10b62ed4b93667bff62a3d82, type: 2}
+    - {fileID: 21300000, guid: 2364a02b017bf0d478f95ddd81239254, type: 2}
+    - {fileID: 21300000, guid: b6922ff3acf3d704d8f05eba10133293, type: 2}
+    - {fileID: 21300000, guid: 7cebaf581c2787b44afccc49deadfd1b, type: 2}
+    - {fileID: 21300000, guid: d5cc8ff2950c4d243a61813a8216cc00, type: 2}
+    - {fileID: 21300000, guid: 72f9a64b0bb6ebf40819e309dcf152be, type: 2}
+    - {fileID: 21300000, guid: 0e0a3b6cac3914349b6c4f251ed1614b, type: 2}
+    - {fileID: 21300000, guid: 4e688ba2b1b0c6d448585b43c10ac97f, type: 2}
+    - {fileID: 21300000, guid: 098722a0a2765474a85e393b40a95ed4, type: 2}
+    - {fileID: 21300000, guid: cefafbf622597234c88203453de50d2f, type: 2}
+    - {fileID: 21300000, guid: e08cfeffcc9fe2840a1fec52d2e5e17d, type: 2}
+    - {fileID: 21300000, guid: 592c3d00e3eed624cb47b5b1dd8c2f75, type: 2}
+    - {fileID: 21300000, guid: 4deb29d1486ca954295707e78e0bb8dc, type: 2}
+    - {fileID: 21300000, guid: f290ad65cf22d284bb738ad04f8bf141, type: 2}
+    - {fileID: 21300000, guid: 1644e21d88b1d914187a56c0bfebb543, type: 2}
+    - {fileID: 21300000, guid: 4e1ce941ecbcbdf4baffd8dd58b6a200, type: 2}
+    - {fileID: 21300000, guid: 5a8683e6ef8cb5d44b14c2db3ff88bea, type: 2}
+    - {fileID: 21300000, guid: f2201b2556f1ce74f9ec15a6b23e2b20, type: 2}
+    - {fileID: 21300000, guid: e966abaa5835d5844b8f16a6c3eddafc, type: 2}
+    - {fileID: 21300000, guid: 2207ad05ae088d64ab8e40eaa0f818d6, type: 2}
+    - {fileID: 21300000, guid: 9fe21821cdf44d245aaa21d166323966, type: 2}
+    - {fileID: 21300000, guid: 2c8dd7d26a56eab4fa08d6e2e545f619, type: 2}
+    - {fileID: 21300000, guid: efa05ac8ca85ff54c844265bcc3a766a, type: 2}
+    - {fileID: 21300000, guid: ba212c28e70604b47aed0341f6921a6d, type: 2}
+    - {fileID: 21300000, guid: 3c07bdfebe592b64487cbcea0e3a3beb, type: 2}
+    - {fileID: 21300000, guid: c546d28a3cd7868438725afe319df3cb, type: 2}
+    - {fileID: 21300000, guid: 8b1a4a50c18f08c49ac9181b7cf10bfc, type: 2}
+    - {fileID: 21300000, guid: 146ccf5d6e935564b901de7a87be40ce, type: 2}
+    - {fileID: 21300000, guid: 6a6cc62a5c74c634e8ef1ffba59a1ee9, type: 2}
+    - {fileID: 21300000, guid: 30490e25d49c0444293b9543d536ae36, type: 2}
+    - {fileID: 21300000, guid: 649f9b1a5dd16a549a26846944f791d8, type: 2}
+    - {fileID: 21300000, guid: a2cf8c02d77ee6146a1e5ed012ea642e, type: 2}
+    - {fileID: 21300000, guid: 41899fa9f2f9e8f4b93f102b339b2d42, type: 2}
+    - {fileID: 21300000, guid: d4068d360b627594e92f4931bac81dfa, type: 2}
+    - {fileID: 21300000, guid: 71f48c43d95536d449b46cc0e6675a92, type: 2}
+    - {fileID: 21300000, guid: 01e0559bf351ad149af227001a213a87, type: 2}
+    - {fileID: 21300000, guid: 9e9a25fa60f5fc043b3afd8bab60ab57, type: 2}
+    - {fileID: 21300000, guid: 0311d5c87fe83d24884187be9439e6e1, type: 2}
+    - {fileID: 21300000, guid: eb044bdca4935b8488fda027a2ecbeb2, type: 2}
+    - {fileID: 21300000, guid: ea7a6f12e1f852b4ea006750607bcc3b, type: 2}
+    - {fileID: 21300000, guid: 02a71a0ad038fc946983e2092778456d, type: 2}
+    - {fileID: 21300000, guid: a823589d81b87c344b9af29e7485e854, type: 2}
+    - {fileID: 21300000, guid: d461da65eccb1e149b1ebd532d502526, type: 2}
+    - {fileID: 21300000, guid: 0c201cd8ccb47754ebd1b94c4d06c95a, type: 2}
+    - {fileID: 21300000, guid: 5f370e067eeef754184180c508878750, type: 2}
+    - {fileID: 21300000, guid: ad2b7c4ee589155469fd76bd7869423c, type: 2}
+    - {fileID: 21300000, guid: b1d0c2c0b0913234da98845b3d7ff86e, type: 2}
+    - {fileID: 21300000, guid: 3408089ae1bfd8d4583638d2f9d2adfe, type: 2}
+    - {fileID: 21300000, guid: 9f8ab67cd3cced64886f62503d6665a0, type: 2}
+    - {fileID: 21300000, guid: 94e9b27bb54840a409d7223007f6f2fc, type: 2}
+    - {fileID: 21300000, guid: 990b2cdf3ba1a774cb1ab963e36c3678, type: 2}
+    - {fileID: 21300000, guid: ab136f8c04254eb429113c6f39cc1167, type: 2}
+    - {fileID: 21300000, guid: 7f9aed3e8b20c2d4b94c27d2ee4968b6, type: 2}
+    - {fileID: 21300000, guid: 8e41da2df013a5b4bafd001a921228f9, type: 2}
+    - {fileID: 21300000, guid: 2f360b5261a7a3241a54b6a3268c80bb, type: 2}
+    - {fileID: 21300000, guid: d30afd15cef72534187efe94db864c03, type: 2}
+    _newKey:

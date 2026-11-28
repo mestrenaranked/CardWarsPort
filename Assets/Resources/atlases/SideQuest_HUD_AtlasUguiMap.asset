@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: SideQuest_HUD_AtlasUguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - sidequest_dialog
+    - sidequest_exclaim
+    - sidequest_roundframe
+    - sidequest_roundpanel
+    - Tutorial_Arrow
+    _values:
+    - {fileID: 21300000, guid: 6b3853598c328bf4d9f2bc5b58b2be22, type: 2}
+    - {fileID: 21300000, guid: 38ac622473a5797409c44b9adfd2e89c, type: 2}
+    - {fileID: 21300000, guid: dc9b80e7a1b4e5f40b7fb522f2a234be, type: 2}
+    - {fileID: 21300000, guid: 2ec43ee4ea90444418fd58ea40fc6802, type: 2}
+    - {fileID: 21300000, guid: 7d8cd080e35d90a4c95e4d48a8c29e5a, type: 2}
+    _newKey:

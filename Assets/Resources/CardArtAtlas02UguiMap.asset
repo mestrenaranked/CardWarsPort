@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: CardArtAtlas02UguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - Building_Autoplucker
+    - Building_FruitCake
+    - Creature_BanshePrincess
+    - Creature_BansheQueen
+    - Creature_BogbansheAngel
+    - Creature_BogBum
+    - Creature_BogfrogBomb
+    - Creature_ChadBear
+    - Creature_Cottonpult
+    - Creature_DrStuffenstein
+    - Creature_FlySwatter
+    - Creature_FuriousChick
+    - Creature_FuriousHen
+    - Creature_FuriousRooster
+    - Creature_ManWitch
+    - Creature_MusicMallard
+    - Creature_PapercutTiger
+    - Creature_Unicyclops
+    - Creature_VampBaldMan
+    - Creature_VampCactus
+    - Creature_VampCorn
+    - Creature_VampGhost
+    - Creature_VampMarshmallow
+    - Spell_BlackholePendant
+    - Spell_BloodTransfusion
+    _values:
+    - {fileID: 21300000, guid: f10c87d46c869c4499c654928240b7c0, type: 2}
+    - {fileID: 21300000, guid: 7b8e4f368b92bcc4b9583425ca63d0f8, type: 2}
+    - {fileID: 21300000, guid: de174843ed5659e4495e0122fd97f11e, type: 2}
+    - {fileID: 21300000, guid: 0918cbf4e787fca489492bc17e5e3a27, type: 2}
+    - {fileID: 21300000, guid: d0360427344ee2e45a121b11601a2cdf, type: 2}
+    - {fileID: 21300000, guid: a250dbdd22619da418c509ddb5b61e87, type: 2}
+    - {fileID: 21300000, guid: de535baa8af57e145a6cf522370faaf3, type: 2}
+    - {fileID: 21300000, guid: b531e0b1cc298844bbe93246b0514575, type: 2}
+    - {fileID: 21300000, guid: 685ad6cbdb1d5c440920d5251219e4d5, type: 2}
+    - {fileID: 21300000, guid: 22758df343c710044abef16b073436bb, type: 2}
+    - {fileID: 21300000, guid: 2830574968503224083ab37e27466c03, type: 2}
+    - {fileID: 21300000, guid: 7d31df916fa2c674499d81dd80f0e7f5, type: 2}
+    - {fileID: 21300000, guid: 4ee9bb95efab17e4a87efeac5adb7704, type: 2}
+    - {fileID: 21300000, guid: 5511651a518d4ee4aa5c3c1008891fea, type: 2}
+    - {fileID: 21300000, guid: b9888f0196214f44e8c31fe5c3948e07, type: 2}
+    - {fileID: 21300000, guid: d42786f232987354c89bc6b601bae6c0, type: 2}
+    - {fileID: 21300000, guid: 4f83f10b74e2dfa40addb4dee87ab2ca, type: 2}
+    - {fileID: 21300000, guid: ad39e8c64bb33624eb05b0a2d8b72d72, type: 2}
+    - {fileID: 21300000, guid: 363ac5f1cea5e394381169b1320f11b1, type: 2}
+    - {fileID: 21300000, guid: 0fc18bbf8eee0634db7d0845f31c106b, type: 2}
+    - {fileID: 21300000, guid: 9b66f52efd0bdc741b313cb942524729, type: 2}
+    - {fileID: 21300000, guid: d32ab4f810551dd42a19e216b48424f4, type: 2}
+    - {fileID: 21300000, guid: 3eebfa5912e84dc48beae50644dec941, type: 2}
+    - {fileID: 21300000, guid: d3dc3e917eaac0f4fbf41bc73f2c3500, type: 2}
+    - {fileID: 21300000, guid: 68927c5707a9b1c45b5620b6b091f8d7, type: 2}
+    _newKey:

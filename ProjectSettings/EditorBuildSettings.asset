@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scene/Scenes/StartupScene.unity
+    guid: cfb202d3d8b8a4945a4c0ed76cb4078f
+  - enabled: 1
+    path: Assets/Scene/Scenes/AppReloadScene.unity
+    guid: 8ada922fa60675043a73df0a673eca99
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/AdventureTime.unity
+    guid: d872e358bc173874c982735693f338c1
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/AdventureTimeEnvironmentChristmas.unity
+    guid: a20ab9a419cb707409c603ce198c69a6
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/AdventureTimeEnvironmentHalloween.unity
+    guid: 56fe1f5484958bd488e9738f2e287a07
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/AssetLoader.unity
+    guid: 69320f0fd9d8b8d40be5d986afb664be
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/AuthScene.unity
+    guid: 3c4788b33af5d3745bf5ce9a7e4190ac
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/BattleScene.unity
+    guid: 6d11666d9d37a9543a8d8bf361fd46ec
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/DeckManagerScene.unity
+    guid: 3728b414cc99d3c49a0e7a853989bdfc
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/LoadingScreen.unity
+    guid: eaeefb9a425d17f429b2887b7409cf16
+  - enabled: 1
+    path: Assets/Scene/_hirez/Scenes/QuestMapScene.unity
+    guid: b0c5269a985e2f04c9ab7c5afcf0cda4

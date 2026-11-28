@@ -1,0 +1,90 @@
+using System.Collections;
+using UnityEngine;
+
+public class NcDrawFpsRect : MonoBehaviour
+{
+	public bool centerTop = true;
+
+	public Rect startRect = new Rect(0f, 0f, 75f, 50f);
+
+	public bool updateColor = true;
+
+	public bool allowDrag = true;
+
+	public float frequency = 0.5f;
+
+	public int nbDecimal = 1;
+
+	private float accum;
+
+	private int frames;
+
+	private Color color = Color.white;
+
+	private string sFPS = string.Empty;
+
+	private GUIStyle style;
+
+	private void Start()
+	{
+		StartCoroutine(FPS());
+	}
+
+	private void Update()
+	{
+		accum += Time.timeScale / Time.deltaTime;
+		frames++;
+	}
+
+	private IEnumerator FPS()
+	{
+		while (true)
+		{
+			float fps = accum / (float)frames;
+			sFPS = fps.ToString("f" + Mathf.Clamp(nbDecimal, 0, 10));
+			Color color;
+			if (fps >= 30f)
+			{
+				color = Color.green;
+			}
+			else
+			{
+				color = ((fps > 10f) ? Color.yellow : Color.red);
+			}
+			this.color = color;
+			accum = 0f;
+			frames = 0;
+			yield return new WaitForSeconds(frequency);
+		}
+	}
+
+	private void OnGUI()
+	{
+		if (style == null)
+		{
+			style = new GUIStyle(GUI.skin.label);
+			style.normal.textColor = Color.white;
+			style.alignment = TextAnchor.MiddleCenter;
+		}
+		GUI.color = (updateColor ? color : Color.white);
+		Rect clientRect = startRect;
+		if (centerTop)
+		{
+			clientRect.x += (float)(Screen.width / 2) - clientRect.width / 2f;
+		}
+		startRect = GUI.Window(0, clientRect, DoMyWindow, string.Empty);
+		if (centerTop)
+		{
+			startRect.x -= (float)(Screen.width / 2) - clientRect.width / 2f;
+		}
+	}
+
+	private void DoMyWindow(int windowID)
+	{
+		GUI.Label(new Rect(0f, 0f, startRect.width, startRect.height), sFPS + " FPS", style);
+		if (allowDrag)
+		{
+			GUI.DragWindow(new Rect(0f, 0f, Screen.width, Screen.height));
+		}
+	}
+}

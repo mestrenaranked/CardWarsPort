@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: SideQuest_Newt_AtlasUguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - SideQuest_Newt_done
+    - SideQuest_Newt_give
+    - SideQuest_Newt_item
+    _values:
+    - {fileID: 21300000, guid: 8905e6ff29f7fe7429423a14e7de2268, type: 2}
+    - {fileID: 21300000, guid: 3e95165468d0b0444b36c9ebcfdd1d37, type: 2}
+    - {fileID: 21300000, guid: e12856c85d08c59409a8e25bb6bf40ad, type: 2}
+    _newKey:

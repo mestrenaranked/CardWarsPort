@@ -1,0 +1,57 @@
+{
+  "localization": [
+    {
+      "asset": "EN_Tutorial",
+      "entries": 115
+    },
+    {
+      "asset": "PT_NIS",
+      "entries": 219
+    },
+    {
+      "asset": "PT_Names",
+      "entries": 532
+    },
+    {
+      "asset": "EN_Scenes",
+      "entries": 210
+    },
+    {
+      "asset": "PT_Menu",
+      "entries": 499
+    },
+    {
+      "asset": "EN_Menu",
+      "entries": 499
+    },
+    {
+      "asset": "PT_Tutorial",
+      "entries": 115
+    },
+    {
+      "asset": "PT_Scenes",
+      "entries": 210
+    },
+    {
+      "asset": "EN_NIS",
+      "entries": 219
+    },
+    {
+      "asset": "EN_Names",
+      "entries": 532
+    },
+    {
+      "asset": "PT_Descriptions",
+      "entries": 595
+    },
+    {
+      "asset": "EN_Descriptions",
+      "entries": 595
+    }
+  ],
+  "localizedCards": 416,
+  "ptNamesResolved": 416,
+  "scriptBindings": 488,
+  "uniqueScripts": 201,
+  "unresolvedScripts": []
+}

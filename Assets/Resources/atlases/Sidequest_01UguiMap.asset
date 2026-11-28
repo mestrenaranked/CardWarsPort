@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 257fdd44ad10575d275ee53cb5b404d9, type: 3}
+  m_Name: Sidequest_01UguiMap
+  m_EditorClassIdentifier:
+  spriteMap:
+    _keys:
+    - halloween_item
+    - NEWT_done
+    - NEWT_give
+    - PARTYGOD_done
+    - PARTYGOD_give
+    - sidequest_Button
+    - sidequest_dialog
+    - sidequest_exclaim
+    - sidequest_itemCUTEKING
+    - sidequest_itemNEWT
+    - sidequest_itemPARTYGOD
+    - Sidequest_ItemTreeTrunks
+    - Sidequest_Marceline_done
+    - Sidequest_Marceline_give
+    - sidequest_roundframe
+    - sidequest_roundpanel
+    - TreeTrunks_done
+    - TreeTrunks_give
+    _values:
+    - {fileID: 21300000, guid: 76090c225a7f7f245aa395aec3b6ee26, type: 2}
+    - {fileID: 21300000, guid: acce36d5e53c3bc4e9af50878c1a436a, type: 2}
+    - {fileID: 21300000, guid: fb0657caf6098fe40b74adbdecc161cb, type: 2}
+    - {fileID: 21300000, guid: fdf8655ce9eeff54d9e0a37b8866b2e1, type: 2}
+    - {fileID: 21300000, guid: 11ec60462f50b6b499064057222574f8, type: 2}
+    - {fileID: 21300000, guid: 82888f7116ee38b428719b5dd0ff8dee, type: 2}
+    - {fileID: 21300000, guid: 0d494a36f14ce704b9086b39d9730171, type: 2}
+    - {fileID: 21300000, guid: 5896c1d0e1163114186a14b45d0958c5, type: 2}
+    - {fileID: 21300000, guid: d82dba90a31e5b44c891329aa86c95c2, type: 2}
+    - {fileID: 21300000, guid: dfd360ae69dfbc4448b50fe1d6626543, type: 2}
+    - {fileID: 21300000, guid: 285996da4848518419f787c99bd89724, type: 2}
+    - {fileID: 21300000, guid: 4959dd3b40bf0a34fbe8bc3722d50d1f, type: 2}
+    - {fileID: 21300000, guid: 72d09ac188501b94fb027be39b58348f, type: 2}
+    - {fileID: 21300000, guid: 05d6853bcdd4cbc4b8a5c11b09a5b1a3, type: 2}
+    - {fileID: 21300000, guid: 532e6aa6582a68a4db222ccbe696e072, type: 2}
+    - {fileID: 21300000, guid: f77c43ceb1c1aa14dbde0f0dc794d183, type: 2}
+    - {fileID: 21300000, guid: ee95c55b853406b419368aa27e0ed2bc, type: 2}
+    - {fileID: 21300000, guid: cab8d38f2b078814fa64e6692c9bb014, type: 2}
+    _newKey:

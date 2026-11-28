@@ -1,0 +1,15 @@
+{
+  "licenseActivationObserved": true,
+  "projectPathObserved": true,
+  "gameAssemblyCompiledByUnity": true,
+  "compiledAssemblyBytes": 2508800,
+  "compilerErrorsObserved": [],
+  "updatedTextures": 292,
+  "totalExportedTextures": 2057,
+  "importStillInProgress": true,
+  "automaticValidationInstalled": true,
+  "automaticValidationSourceCompileErrors": 0,
+  "playModeTested": false,
+  "androidBuildTested": false,
+  "limitation": "Observation during first import; not a final import or runtime result."
+}

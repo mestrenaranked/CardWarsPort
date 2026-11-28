@@ -1,0 +1,48 @@
+{
+  "projectVersion": "m_EditorVersion: 2017.4.40f1",
+  "files": 22150,
+  "bytes": 771052425,
+  "extensions": {
+    ".json": 437,
+    ".asset": 2442,
+    ".txt": 47,
+    ".anim": 883,
+    ".meta": 10830,
+    ".controller": 4,
+    ".ogg": 1055,
+    ".ttf": 3,
+    ".prefab": 1511,
+    ".mat": 1424,
+    ".dll": 2,
+    ".shader": 23,
+    "": 1,
+    ".png": 2057,
+    ".cs": 1420,
+    ".unity": 11
+  },
+  "buildScenes": [
+    "Assets/Scene/Scenes/StartupScene.unity",
+    "Assets/Scene/Scenes/AppReloadScene.unity",
+    "Assets/Scene/_hirez/Scenes/AdventureTime.unity",
+    "Assets/Scene/_hirez/Scenes/AdventureTimeEnvironmentChristmas.unity",
+    "Assets/Scene/_hirez/Scenes/AdventureTimeEnvironmentHalloween.unity",
+    "Assets/Scene/_hirez/Scenes/AssetLoader.unity",
+    "Assets/Scene/_hirez/Scenes/AuthScene.unity",
+    "Assets/Scene/_hirez/Scenes/BattleScene.unity",
+    "Assets/Scene/_hirez/Scenes/DeckManagerScene.unity",
+    "Assets/Scene/_hirez/Scenes/LoadingScreen.unity",
+    "Assets/Scene/_hirez/Scenes/QuestMapScene.unity"
+  ],
+  "missingBuildScenes": [],
+  "duplicateGuids": [],
+  "scriptReferencesChecked": 23416,
+  "missingScriptGuids": {},
+  "externalEngineScripts": [
+    {
+      "guid": "f5f67c52d1564df4a8936ccd202a3bd8",
+      "description": "UnityEngine.UI (Editor built-in; import resolution still untested)",
+      "references": 4203
+    }
+  ],
+  "scope": "Static file, scene and script GUID checks. Engine GUID classification is not an Editor import or gameplay test."
+}

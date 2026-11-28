@@ -1,0 +1,12 @@
+{
+  "compiler": "Roslyn supplied with PowerShell",
+  "languageVersion": "CSharp4",
+  "source": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Recovered\\ExportedProject\\Assets\\Editor",
+  "success": true,
+  "sourceFiles": 1,
+  "referenceFiles": 60,
+  "errors": 0,
+  "warnings": 0,
+  "diagnostics": [],
+  "scope": "Standalone compilation against the original managed DLLs. Does not test Unity import, scenes, Android, or gameplay."
+}

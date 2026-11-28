@@ -1,0 +1,2281 @@
+{
+  "compiler": "Roslyn supplied with PowerShell",
+  "languageVersion": "CSharp4",
+  "source": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy",
+  "success": true,
+  "sourceFiles": 1420,
+  "referenceFiles": 59,
+  "errors": 0,
+  "warnings": 324,
+  "diagnostics": [
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\HUDFPS.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerEventsSamplePart1.cs",
+      "line": 34
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EmitParticles.cs",
+      "line": 5
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FPSCounter.cs",
+      "line": 10
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestSingleMain.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SwipeParticlesEmitter.cs",
+      "line": 5
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 557
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 557
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 89
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 91
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleRenderer\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 93
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\BasicGesturesSample.cs",
+      "line": 90
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\BasicGesturesSample.cs",
+      "line": 90
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.loadedLevelName\u0027 is obsolete: \u0027Use SceneManager to determine what scenes have been loaded\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CornLODScript.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027num\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWBattleEndCameraSwitch.cs",
+      "line": 105
+    },
+    {
+      "id": "CS0253",
+      "severity": "Warning",
+      "message": "Possible unintended reference comparison; to get a value comparison, cast the right hand side to type \u0027Object\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DestroyAndReload.cs",
+      "line": 29
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027LineRenderer.SetWidth(float, float)\u0027 is obsolete: \u0027Use startWidth, endWidth or widthCurve instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DragTrail.cs",
+      "line": 31
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevel(string)\u0027 is obsolete: \u0027Use SceneManager.LoadScene\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EtceteraUIManagerTwo.cs",
+      "line": 45
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevel(string)\u0027 is obsolete: \u0027Use SceneManager.LoadScene\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EtceteraUIManager.cs",
+      "line": 110
+    },
+    {
+      "id": "CS0252",
+      "severity": "Warning",
+      "message": "Possible unintended reference comparison; to get a value comparison, cast the left hand side to type \u0027MulticastDelegate\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EventDispatcher.cs",
+      "line": 138
+    },
+    {
+      "id": "CS0252",
+      "severity": "Warning",
+      "message": "Possible unintended reference comparison; to get a value comparison, cast the left hand side to type \u0027MulticastDelegate\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EventDispatcher.cs",
+      "line": 83
+    },
+    {
+      "id": "CS0252",
+      "severity": "Warning",
+      "message": "Possible unintended reference comparison; to get a value comparison, cast the left hand side to type \u0027MulticastDelegate\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EventDispatcher.cs",
+      "line": 26
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerEventsSamplePart1.cs",
+      "line": 119
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerEventsSamplePart1.cs",
+      "line": 131
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerEventsSamplePart1.cs",
+      "line": 131
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027LineRenderer.SetVertexCount(int)\u0027 is obsolete: \u0027Use positionCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerEventsSamplePart2.cs",
+      "line": 63
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FPSCounter.cs",
+      "line": 20
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestMain.cs",
+      "line": 67
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestMain.cs",
+      "line": 71
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 161
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 161
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 162
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 163
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 164
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.enableEmission\u0027 is obsolete: \u0027enableEmission property is deprecated. Use emission.enabled instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 210
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 215
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 218
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestControls.cs",
+      "line": 218
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestMain.cs",
+      "line": 130
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestMain.cs",
+      "line": 154
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestMain.cs",
+      "line": 165
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestMain.cs",
+      "line": 172
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestSingleMain.cs",
+      "line": 44
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestSingleMain.cs",
+      "line": 101
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FxmTestSingleMain.cs",
+      "line": 104
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027num\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GameState.cs",
+      "line": 2209
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027num\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GameState.cs",
+      "line": 2220
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\HUDFPS.cs",
+      "line": 21
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\HUDFPS.cs",
+      "line": 23
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 322
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 324
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 326
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 328
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 371
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 373
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 375
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 377
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027text\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KontagentBinding.cs",
+      "line": 223
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027num\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KontagentBinding.cs",
+      "line": 229
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027text\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KontagentBinding.cs",
+      "line": 240
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KontagentBinding.cs",
+      "line": 246
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027text\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KontagentBinding.cs",
+      "line": 252
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KontagentBinding.cs",
+      "line": 263
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\LocalizedAsset.cs",
+      "line": 23
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\LocalizedAsset.cs",
+      "line": 25
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\LocalizedAsset.cs",
+      "line": 25
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1189
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1192
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1194
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1197
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcAttachPrefab.cs",
+      "line": 205
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcDrawFpsText.cs",
+      "line": 15
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcDrawFpsText.cs",
+      "line": 34
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcDrawFpsText.cs",
+      "line": 37
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcDrawFpsText.cs",
+      "line": 41
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcDrawFpsText.cs",
+      "line": 45
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 130
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 130
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 113
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 113
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 161
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 162
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleRenderer\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 163
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleEmit.cs",
+      "line": 145
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleEmit.cs",
+      "line": 147
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevel(int)\u0027 is obsolete: \u0027Use SceneManager.LoadScene\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcSafeTool.cs",
+      "line": 71
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 77
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 80
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027num\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcUvAnimation.cs",
+      "line": 44
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 96
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 99
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.Particle.size\u0027 is obsolete: \u0027size property is deprecated. Use startSize or GetCurrentSize() instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 301
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 315
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 316
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.enableEmission\u0027 is obsolete: \u0027enableEmission property is deprecated. Use emission.enabled instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 442
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 156
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 156
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 163
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 163
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 169
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 286
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 286
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 287
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 288
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 289
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 291
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 291
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 296
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1956
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1958
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1960
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1962
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1979
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1981
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1983
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 1985
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 14
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 17
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 108
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 111
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 121
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 124
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.enableEmission\u0027 is obsolete: \u0027enableEmission property is deprecated. Use emission.enabled instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 366
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 369
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 369
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 370
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 371
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcEffectBehaviour.cs",
+      "line": 372
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 470
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 471
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleRenderer\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 472
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 526
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 527
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleRenderer\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 528
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Particle\u0027 is obsolete: \u0027This is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 552
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.startSize\u0027 is obsolete: \u0027startSize property is deprecated. Use main.startSize or main.startSizeMultiplier instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 594
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.startLifetime\u0027 is obsolete: \u0027startLifetime property is deprecated. Use main.startLifetime or main.startLifetimeMultiplier instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 595
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.emissionRate\u0027 is obsolete: \u0027emissionRate property is deprecated. Use emission.rateOverTime, emission.rateOverDistance, emission.rateOverTimeMultiplier or emission.rateOverDistanceMultiplier instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 596
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.startSpeed\u0027 is obsolete: \u0027startSpeed property is deprecated. Use main.startSpeed or main.startSpeedMultiplier instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 597
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.Particle.size\u0027 is obsolete: \u0027size property is deprecated. Use startSize or GetCurrentSize() instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSystem.cs",
+      "line": 649
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 289
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 310
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Transform.GetChildCount()\u0027 is obsolete: \u0027use Transform.childCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NgObject.cs",
+      "line": 326
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 53
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 55
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 56
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 57
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleAnimator\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 57
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleSystem.enableEmission\u0027 is obsolete: \u0027enableEmission property is deprecated. Use emission.enabled instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 71
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 86
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NsSharedManager.cs",
+      "line": 88
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\OpenUrlScript.cs",
+      "line": 52
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027LineRenderer.SetVertexCount(int)\u0027 is obsolete: \u0027Use positionCount instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\PointCloudGestureRenderer.cs",
+      "line": 36
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2530
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2532
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2534
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2536
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2573
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2575
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2577
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUIText\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 2579
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027SystemInfo.supportsRenderTextures\u0027 is obsolete: \u0027supportsRenderTextures always returns true, no need to call it\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\PostEffectsBase.cs",
+      "line": 94
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevel(int)\u0027 is obsolete: \u0027Use SceneManager.LoadScene\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SampleUI.cs",
+      "line": 81
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3277
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3289
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3290
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3291
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3303
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3304
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3305
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3317
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3318
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027GUITexture\u0027 is obsolete: \u0027This component is part of the legacy UI system and will be removed in a future release.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 3319
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\ScreenRaycaster.cs",
+      "line": 40
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027num4\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 4295
+    },
+    {
+      "id": "CS0252",
+      "severity": "Warning",
+      "message": "Possible unintended reference comparison; to get a value comparison, cast the left hand side to type \u0027Object\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SingletonGameObject.cs",
+      "line": 48
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevelAsync(string)\u0027 is obsolete: \u0027Use SceneManager.LoadSceneAsync\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SLOTSceneManager.cs",
+      "line": 65
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevelAdditiveAsync(string)\u0027 is obsolete: \u0027Use SceneManager.LoadSceneAsync\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SLOTSceneManager.cs",
+      "line": 91
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.LoadLevel(string)\u0027 is obsolete: \u0027Use SceneManager.LoadScene\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\StartMenu.cs",
+      "line": 57
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.loadedLevelName\u0027 is obsolete: \u0027Use SceneManager to determine what scenes have been loaded\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SwampLODScript.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027text\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SQContentPatcher.cs",
+      "line": 401
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027ParticleEmitter\u0027 is obsolete: \u0027This component is part of the legacy particle system, which is deprecated and will be removed in a future release. Use the ParticleSystem component instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SwipeParticlesEmitter.cs",
+      "line": 15
+    },
+    {
+      "id": "CS1717",
+      "severity": "Warning",
+      "message": "Assignment made to same variable; did you mean to assign something else?",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 182
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027i\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 160
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027text\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TFWebFileServer.cs",
+      "line": 141
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027RuntimePlatform.WP8Player\u0027 is obsolete: \u0027Windows Phone 8 was removed in 5.3\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UICamera.cs",
+      "line": 577
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027RuntimePlatform.BlackBerryPlayer\u0027 is obsolete: \u0027BlackBerryPlayer export is no longer supported in Unity 5.4\u002B.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UICamera.cs",
+      "line": 577
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027RuntimePlatform.PS3\u0027 is obsolete: \u0027PS3 export is no longer supported in Unity \u003E=5.5.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UICamera.cs",
+      "line": 587
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027RuntimePlatform.XBOX360\u0027 is obsolete: \u0027Xbox360 export is no longer supported in Unity 5.5\u002B.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UICamera.cs",
+      "line": 587
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\InflateManager.cs",
+      "line": 105
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\InflateCodes.cs",
+      "line": 85
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\InflateCodes.cs",
+      "line": 483
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag2\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\InflateCodes.cs",
+      "line": 585
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\InflateBlocks.cs",
+      "line": 104
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\DeflateManager.cs",
+      "line": 662
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\DeflateManager.cs",
+      "line": 816
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.RegisterLogCallback(Application.LogCallback)\u0027 is obsolete: \u0027Application.RegisterLogCallback is deprecated. Use Application.logMessageReceived instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Prime31\\MonoBehaviourGUI.cs",
+      "line": 163
+    },
+    {
+      "id": "CS0618",
+      "severity": "Warning",
+      "message": "\u0027Application.RegisterLogCallback(Application.LogCallback)\u0027 is obsolete: \u0027Application.RegisterLogCallback is deprecated. Use Application.logMessageReceived instead.\u0027",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Prime31\\MonoBehaviourGUI.cs",
+      "line": 170
+    },
+    {
+      "id": "CS0219",
+      "severity": "Warning",
+      "message": "The variable \u0027flag\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\DeflateManager.cs",
+      "line": 899
+    },
+    {
+      "id": "CS1717",
+      "severity": "Warning",
+      "message": "Assignment made to same variable; did you mean to assign something else?",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Prime31\\JsonFormatter.cs",
+      "line": 45
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027TweenAlpha.mTrans\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TweenAlpha.cs",
+      "line": 10
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027TickerManager.CurrentMessage\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TickerManager.cs",
+      "line": 36
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWiTweenVantageCam.triggerScript\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWiTweenVantageCam.cs",
+      "line": 41
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWBattleSequenceController.debugTotalDelay\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWBattleSequenceController.cs",
+      "line": 144
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027AnalyticsManager.isOffline\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\AnalyticsManager.cs",
+      "line": 125
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027TweenColor.mTrans\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TweenColor.cs",
+      "line": 10
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWPortraitAbility.colActive\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWPortraitAbility.cs",
+      "line": 17
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWCreatureHPBarFaceCam.creatureScript\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWCreatureHPBarFaceCam.cs",
+      "line": 17
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027LowerMP.Locked\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\LowerMP.cs",
+      "line": 3
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugPauseGame.debugFPS\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugPauseGame.cs",
+      "line": 11
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027MaiseWalkerScript.Vector\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\MaiseWalkerScript.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWBattleEndCameraSwitch.expdNewX\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWBattleEndCameraSwitch.cs",
+      "line": 21
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.TextureWidth\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 52
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027KFFPlayhavenReward.ShowReceivePopup\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFPlayhavenReward.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027KFFUpsightVGController.instance\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFUpsightVGController.cs",
+      "line": 19
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWQuestMapFlyGem._keyPressed\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWQuestMapFlyGem.cs",
+      "line": 32
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.LineSpacing\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 46
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027NisTweenAlpha.mTrans\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NisTweenAlpha.cs",
+      "line": 12
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027KFFLODManager.isLowEndDevice\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFLODManager.cs",
+      "line": 9
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugTutorial.pMgr\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugTutorial.cs",
+      "line": 11
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027UICamera.mLayerMask\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UICamera.cs",
+      "line": 150
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027P31Prefs._iCloudDocumentStoreAvailable\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\P31Prefs.cs",
+      "line": 8
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027AnalyticsManager.TurnOff\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\AnalyticsManager.cs",
+      "line": 117
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.creditsLabelParent\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 124
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027KFFUpsightManager.PurchaseID\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFUpsightManager.cs",
+      "line": 27
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027UIWidget.mDiffRot\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UIWidget.cs",
+      "line": 47
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWCreatureHPBar.particleObj\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWCreatureHPBar.cs",
+      "line": 59
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWKetchupBottleScript.dragBeginPos\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWKetchupBottleScript.cs",
+      "line": 62
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027iTweenEvent.instantiatedTween\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTweenEvent.cs",
+      "line": 122
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027GPGTurnBasedMatch.data\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GPGTurnBasedMatch.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027FingerGestures.Finger.collider\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerGestures.cs",
+      "line": 48
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWDeckManagerAdditiveLoad.uiCameraMap\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWDeckManagerAdditiveLoad.cs",
+      "line": 10
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.OutlineColorG\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 37
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWTutorialClosePanelScript.pManager\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTutorialClosePanelScript.cs",
+      "line": 19
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.templateLabel\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 41
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027AnalyticsManager.KontagentTestMode\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\AnalyticsManager.cs",
+      "line": 115
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027EtceteraGUIManagerTwo.imagePath\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\EtceteraGUIManagerTwo.cs",
+      "line": 8
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027FingerGestures.Finger.prevCollider\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerGestures.cs",
+      "line": 50
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027KFFPlayhavenReward._Parser\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFPlayhavenReward.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027SQWebFileServer.friendsAllRequestsSentUri\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SQWebFileServer.cs",
+      "line": 31
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027iTween.kinematic\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTween.cs",
+      "line": 152
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.OutlineColorB\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 40
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.Text\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027AnalyticsManager.playerId\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\AnalyticsManager.cs",
+      "line": 123
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.OutlineColorR\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 34
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.LocStringOrFilename\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 47
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027SBAnalytics.turtleID\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SBAnalytics.cs",
+      "line": 94
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027SQSettings.bundleVersion\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SQSettings.cs",
+      "line": 23
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027MaiseWalkerScript.GameCamera\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\MaiseWalkerScript.cs",
+      "line": 5
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027FingerEventDetector.activeFinger\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FingerEventDetector.cs",
+      "line": 61
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWMapTap.shouldClearListOnError\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWMapTap.cs",
+      "line": 14
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWCharacterAnimController.timer\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWCharacterAnimController.cs",
+      "line": 44
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.Texture\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 19
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWHeartAnimSequencer._keyPressed\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWHeartAnimSequencer.cs",
+      "line": 28
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DungeonWorldItem.lockEventTime\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DungeonWorldItem.cs",
+      "line": 16
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWTutorialsPopup.timer\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTutorialsPopup.cs",
+      "line": 44
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugTutorial.pMgrDeck\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugTutorial.cs",
+      "line": 15
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027UIWidget.mDiffScale\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UIWidget.cs",
+      "line": 49
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWFuseCraftSequencer._keyPressed\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWFuseCraftSequencer.cs",
+      "line": 76
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027KFFUpsightManager.wwwVerifyPurchase\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFUpsightManager.cs",
+      "line": 25
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWTBDragToMove.gestureRecognizer\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTBDragToMove.cs",
+      "line": 36
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWBattleEndCameraSwitch.shrkNewW\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWBattleEndCameraSwitch.cs",
+      "line": 33
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugPauseGameStep.clickCount\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugPauseGameStep.cs",
+      "line": 8
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWCharacterAnimController.printFlag\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWCharacterAnimController.cs",
+      "line": 40
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027PointCloudGestureTemplate.strokeIds\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\PointCloudGestureTemplate.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CreatureManagerScript.NewCoin\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreatureManagerScript.cs",
+      "line": 9
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027PurchaseManager.busyCounter\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\PurchaseManager.cs",
+      "line": 115
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027KFFNotificationManager.RanOnce\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFNotificationManager.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugDisplayDButton.pressedFlag\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugDisplayDButton.cs",
+      "line": 15
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027Session.assignFacebookIDToUserCallback\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Session.cs",
+      "line": 135
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027iTweenEvent.paths\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\iTweenEvent.cs",
+      "line": 116
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugAnimButtonDisplay.setFlag\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugAnimButtonDisplay.cs",
+      "line": 11
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.scrollerPanel\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 43
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027NcParticleSpiral.totParticles\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\NcParticleSpiral.cs",
+      "line": 95
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027SQWebFileServer.scoreUri\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SQWebFileServer.cs",
+      "line": 49
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWTutorialsPopup.flag\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTutorialsPopup.cs",
+      "line": 42
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.mustScrollToEnd\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 53
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027StressTestScript.StressTest\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\StressTestScript.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027TBDragToMove.gestureRecognizer\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TBDragToMove.cs",
+      "line": 22
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugDisplayAnim.debugFPS\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugDisplayAnim.cs",
+      "line": 11
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.acceptButton\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 57
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027LoadingScreenScript.async\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\LoadingScreenScript.cs",
+      "line": 6
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWTutorialClosePanelScript.popupScript\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTutorialClosePanelScript.cs",
+      "line": 17
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.creditLabel\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 122
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027GameState.autoBattle\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GameState.cs",
+      "line": 22
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027ScriptableDictionary\u003CTKey, TValue\u003E._newKey\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\ScriptableDictionary.cs",
+      "line": 17
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TutorialBattleRing.animToPlayWhilePaused\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TutorialBattleRing.cs",
+      "line": 15
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.TextureHeight\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 55
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027DebugTimeScale.debugFPS\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\DebugTimeScale.cs",
+      "line": 13
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027ButtonReactionScript.tweenMethod\u0027 is never assigned to, and will always have its default value ",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\ButtonReactionScript.cs",
+      "line": 19
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CrashAnalytics.inited\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CrashAnalytics.cs",
+      "line": 8
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027GameState.CoinsRewarded\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GameState.cs",
+      "line": 119
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CreatureBattleScript.BattleHitEffect\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreatureBattleScript.cs",
+      "line": 8
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027Utils._random\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Prime31\\Utils.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027ZlibBaseStream.Strategy\u0027 is never assigned to, and will always have its default value ",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Ionic.Zlib\\ZlibBaseStream.cs",
+      "line": 38
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CWBattleEndWinnerStats._keyPressed\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWBattleEndWinnerStats.cs",
+      "line": 94
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027Kochava.debugServer\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Kochava.cs",
+      "line": 105
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027BattleManagerScript.OpponentPortrait\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\BattleManagerScript.cs",
+      "line": 5
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWTutorialClosePanelScript.timer\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTutorialClosePanelScript.cs",
+      "line": 21
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027PointCloudGestureTemplate.positions\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\PointCloudGestureTemplate.cs",
+      "line": 10
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWQuestMapAdditiveLoad.pController\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWQuestMapAdditiveLoad.cs",
+      "line": 19
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027BattleManagerScript.PlayerPortrait\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\BattleManagerScript.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027CreditsUI.TSCreditInfo.YOffset\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CreditsUI.cs",
+      "line": 49
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027GameState.XPRewarded\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GameState.cs",
+      "line": 121
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CrashAnalytics.jniInst\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CrashAnalytics.cs",
+      "line": 6
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027GPGSnapshot.data\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\GPGSnapshot.cs",
+      "line": 6
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027FBScreen.resizable\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\FBScreen.cs",
+      "line": 27
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027SQSettings.bundleShortVersion\u0027 is never assigned to, and will always have its default value null",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SQSettings.cs",
+      "line": 25
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWTutorialClosePanelScript.timeTarget\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWTutorialClosePanelScript.cs",
+      "line": 23
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWPlayCardsController.currentHandCount\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWPlayCardsController.cs",
+      "line": 16
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.scrollSpeed\u0027 is never assigned to, and will always have its default value 0",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 45
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027UIWidget.mDiffPos\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\UIWidget.cs",
+      "line": 45
+    },
+    {
+      "id": "CS0649",
+      "severity": "Warning",
+      "message": "Field \u0027TextScrollerUI.allowWrap\u0027 is never assigned to, and will always have its default value false",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 51
+    },
+    {
+      "id": "CS0169",
+      "severity": "Warning",
+      "message": "The field \u0027CWCommandCardSet.commandCard\u0027 is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\CWCommandCardSet.cs",
+      "line": 19
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027PurchaseManager.isRetrievingProductData\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\PurchaseManager.cs",
+      "line": 127
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027MonoBehaviourGUI._lastTwoFingerTouchTime\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Prime31\\MonoBehaviourGUI.cs",
+      "line": 27
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027AnalyticsManager.KontagentApiKey\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\AnalyticsManager.cs",
+      "line": 113
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027KFFNotificationManager._DayToSec\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFNotificationManager.cs",
+      "line": 5
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027SQAuth.ALLOW_DEBUG\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\SQAuth.cs",
+      "line": 25
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027Kochava.adidBlacklisted\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\Kochava.cs",
+      "line": 127
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027KFFLODManager.isFirstCall\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\KFFLODManager.cs",
+      "line": 7
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027TextScrollerUI.next_update_delay\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\TextScrollerUI.cs",
+      "line": 71
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027MapControllerBase.initialized\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\MapControllerBase.cs",
+      "line": 100
+    },
+    {
+      "id": "CS0414",
+      "severity": "Warning",
+      "message": "The field \u0027LodUiTexture.RESOURCE_STRING\u0027 is assigned but its value is never used",
+      "file": "C:\\Users\\Admin\\Documents\\Comit\\CW\\CardWars-Reverse\\recovered-source\\Assembly-CSharp-Legacy\\LodUiTexture.cs",
+      "line": 45
+    }
+  ],
+  "scope": "Standalone compilation against the original managed DLLs. Does not test Unity import, scenes, Android, or gameplay."
+}

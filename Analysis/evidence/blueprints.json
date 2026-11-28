@@ -1,0 +1,272 @@
+[
+  {
+    "file": "db_Buildings.json",
+    "rows": 27,
+    "bytes": 11381,
+    "sha256": "50bc3646037a0bafbbbd18bd668b4b0d07955479c730c709d7c97c769bf715f9"
+  },
+  {
+    "file": "db_CalendarGift.json",
+    "rows": 300,
+    "bytes": 92321,
+    "sha256": "25b1c8982b9df44e9eefd2137b53b10231357a6959e023cfec85910c1d0a2fee"
+  },
+  {
+    "file": "db_CardBox.json",
+    "rows": 14,
+    "bytes": 910,
+    "sha256": "b1739fd37961bb0a8ac96bc10214fa848b47982a692e6c5fb6e2edebedc26db8"
+  },
+  {
+    "file": "db_Cards.json",
+    "rows": 31,
+    "bytes": 4758,
+    "sha256": "34deb49736d50bd154028d49d2bf1d84769ece9d7d7e2fd29987a89b3bf512e2"
+  },
+  {
+    "file": "db_Characters.json",
+    "rows": 52,
+    "bytes": 41449,
+    "sha256": "0334641aa27bb901aecd6db2a5bb8f2c6c96cc18ce69d2ad9ab9f901863d96d1"
+  },
+  {
+    "file": "db_CharacterVO.json",
+    "rows": 10,
+    "bytes": 841,
+    "sha256": "9a35522b372194f05713ae3ca4978d242ad3b4c7f8467c0788a6388d8b853bdc"
+  },
+  {
+    "file": "db_Cost.json",
+    "rows": 8,
+    "bytes": 721,
+    "sha256": "205562523ca9744d7a63d8b617c18570a3f70a580c0351c54d5b4dea0a9e3536"
+  },
+  {
+    "file": "db_Creatures.json",
+    "rows": 341,
+    "bytes": 180915,
+    "sha256": "ae6d2d2bfe040b558e99dc3e4fdc235400acb77eba3142109f33235f50d7c89e"
+  },
+  {
+    "file": "db_DailyGift.json",
+    "rows": 12,
+    "bytes": 1448,
+    "sha256": "2af8368b6111e27fd57d4685bb1c8dc80755f9308ab2b2aa8c2afefa58c44a20"
+  },
+  {
+    "file": "db_Decks.json",
+    "rows": 15317,
+    "bytes": 2585913,
+    "sha256": "9bdaec7c10ee428e64bc6b68d579a1e98492583847fe8c99d79201b88787b89d"
+  },
+  {
+    "file": "db_DropProfile.json",
+    "rows": 187,
+    "bytes": 216006,
+    "sha256": "f040078e0a5dc0a32d0d06ce5ced73ec193864dffe58d1430c51ee302925c3a6"
+  },
+  {
+    "file": "db_Dungeon.json",
+    "rows": 7,
+    "bytes": 964,
+    "sha256": "3e582eda82b3a19f3fc1ace4798a3a3e8d92f0da7d9909ff9ffe52ca9e8e0c82"
+  },
+  {
+    "file": "db_DungeonGroupSchedule.json",
+    "rows": 7,
+    "bytes": 516,
+    "sha256": "149558291ce39ec4222e8659952d849a077d35418dd5e5a12493d093ffe78bb3"
+  },
+  {
+    "file": "db_DungeonQuestList.json",
+    "rows": 35,
+    "bytes": 2311,
+    "sha256": "35ef2c7372ffe7a310420ef0b98644864157e8146bbd41db1a85db511909b6ff"
+  },
+  {
+    "file": "db_Dweeb.json",
+    "rows": 41,
+    "bytes": 5176,
+    "sha256": "2ebfd05f59e0e2038a722cb919a3f8c8eecbd9bba9f3aab21257d5f0df495ca3"
+  },
+  {
+    "file": "db_ElFisto.json",
+    "rows": 8,
+    "bytes": 1574,
+    "sha256": "f779b8e68c1297376f9e1dd50ff959695737eb70e77a64c0cf50d263f2405bf5"
+  },
+  {
+    "file": "db_Faction.json",
+    "rows": 6,
+    "bytes": 3144,
+    "sha256": "decf8172d9005c45f14bec5e3c2e08240d93360b51881dce1c39a008d9663a3c"
+  },
+  {
+    "file": "db_FCMap.json",
+    "rows": 10,
+    "bytes": 2014,
+    "sha256": "d168e8d736b2928e8bda2c77f29cf410b20745c222fe49a57b206f5666dece58"
+  },
+  {
+    "file": "db_FloopActions.json",
+    "rows": 190,
+    "bytes": 103998,
+    "sha256": "e827efdeaf681af781344519a537702a7ed7cbb9a3b6502e9aae6ad74ccfa067"
+  },
+  {
+    "file": "db_Fusion.json",
+    "rows": 204,
+    "bytes": 51233,
+    "sha256": "ef0067e8b0a001286df3b107876ec3345c040111689d2f900aad00e874a65d25"
+  },
+  {
+    "file": "db_GachaSchedule.json",
+    "rows": 61,
+    "bytes": 13334,
+    "sha256": "d619287de637339c39b608e3981259f249771357b9f5ccb485863eaa918ce291"
+  },
+  {
+    "file": "db_GachaWeights.json",
+    "rows": 384,
+    "bytes": 171531,
+    "sha256": "f1c549f5102e7bbd22d20f0528d1b07d04844dd55b5fd971977b62f5672b2a45"
+  },
+  {
+    "file": "db_IAP.json",
+    "rows": 20,
+    "bytes": 3414,
+    "sha256": "76d314c3175c2c3e4bdc560451d93ba46ddd6dfb11fd2e19f658529d971dcf51"
+  },
+  {
+    "file": "db_InstructionLabel.json",
+    "rows": 6,
+    "bytes": 395,
+    "sha256": "e5020f1824586f977ce04a8b83fc606d95ee3f0396e4b50c89163f2abe26f2b8"
+  },
+  {
+    "file": "db_KeyRing.json",
+    "rows": 1,
+    "bytes": 195,
+    "sha256": "ef52b9f921a137a28e57cd11997359ee0f931a63d33cbac8eef52fb69e7568f7"
+  },
+  {
+    "file": "db_Leaders.json",
+    "rows": 72,
+    "bytes": 76507,
+    "sha256": "12d5cddb1cb8b9766f50710cbb4ddd83b3c17d603d29962ef4e828f029f207dd"
+  },
+  {
+    "file": "db_LvUpScheme.json",
+    "rows": 6,
+    "bytes": 232,
+    "sha256": "a22c10ab73dcb29b3fea88c6a3f3fa7f1f0e24c98d02d96a1a91aa720adb5c8b"
+  },
+  {
+    "file": "db_Map.json",
+    "rows": 8,
+    "bytes": 1517,
+    "sha256": "a568e165f425732e63d9ea8f2a8505ff8fec4cb64689e3f2867ace0d10d2e6e7"
+  },
+  {
+    "file": "db_MP.json",
+    "rows": 1,
+    "bytes": 42,
+    "sha256": "4ae53e7e5fdd0c8eb895daf2fe21cd026875832513f07078b41b109a8c2fbf6f"
+  },
+  {
+    "file": "db_Parameters.json",
+    "rows": 25,
+    "bytes": 1212,
+    "sha256": "1b7cb2d565485bf5052a06c23927e2b3ea321f90a051d5fc6aba8ba02645c393"
+  },
+  {
+    "file": "db_Party.json",
+    "rows": 11,
+    "bytes": 1339,
+    "sha256": "0390b31f31154bad1d6d9137e68ca4f5b649b6d33ae99a908356c01d19395060"
+  },
+  {
+    "file": "db_PlayerTourny.json",
+    "rows": 11,
+    "bytes": 723,
+    "sha256": "d21b8e5b7a89f7541347db2cd78424cfd16460476e37b3a64d45b516919519e9"
+  },
+  {
+    "file": "db_Quest.json",
+    "rows": 346,
+    "bytes": 370371,
+    "sha256": "91b49130b314c9762e754fa03992e17b153333c4de0502d89aa52f69a87e52f6"
+  },
+  {
+    "file": "db_QuestConditions.json",
+    "rows": 53,
+    "bytes": 18252,
+    "sha256": "9f0e7e2f21bf1ca273d7fba2304a14e918697fe33e62b79df3dff93ce170dba9"
+  },
+  {
+    "file": "db_QuestExtra.json",
+    "rows": 51,
+    "bytes": 11740,
+    "sha256": "55230a84272ad6d01bd27cf7c1aae521de28002d51fae49ae9b39defa6983eee"
+  },
+  {
+    "file": "db_RankUp.json",
+    "rows": 110,
+    "bytes": 11371,
+    "sha256": "f2e151ad22806853ee2cc335d60d0715523ba144ac48af5173765e81bb1a4f5e"
+  },
+  {
+    "file": "db_RedeemSchedule.json",
+    "rows": 2,
+    "bytes": 239,
+    "sha256": "84726e13d2286a82785767e3eb2cbf92dd072d43f2eda92017e6d972c1b8eecd"
+  },
+  {
+    "file": "db_RPS.json",
+    "rows": 5,
+    "bytes": 263,
+    "sha256": "81aa564f3e30178f15bf755cf27b236ec8dfacd50887d72083fdd0aa482b6084"
+  },
+  {
+    "file": "db_Schedule.json",
+    "rows": 20,
+    "bytes": 1946,
+    "sha256": "4e4d35ba8863c6d1135d13c42960c77095099f88c18393267948249e6f8a4832"
+  },
+  {
+    "file": "db_SideQuests.json",
+    "rows": 12,
+    "bytes": 10360,
+    "sha256": "e0199f66175a8d98c9b6effd5f4e94c87df9a5b7b971a2315843f4dca8ae5864"
+  },
+  {
+    "file": "db_Spells.json",
+    "rows": 48,
+    "bytes": 19685,
+    "sha256": "2dd0350c186bb2d0c09a5d846b26b3c4280b63daffa66441980d383d8e3a2c7e"
+  },
+  {
+    "file": "db_Tips.json",
+    "rows": 64,
+    "bytes": 7363,
+    "sha256": "01ee1207292c5d22f72c4b31663b3482182e03207e9005749a0f224cf0060a17"
+  },
+  {
+    "file": "db_Tournament.json",
+    "rows": 216,
+    "bytes": 86537,
+    "sha256": "7593e71ab6e7c6c42acd5aa42279e29b16b1c5ffa97505017e532f57adc7eb92"
+  },
+  {
+    "file": "db_Tutorials.json",
+    "rows": 148,
+    "bytes": 234646,
+    "sha256": "4f189a382099a3fb704f304587b33a59816edf83bf1472d18bd84030082edf24"
+  },
+  {
+    "file": "db_VirtualGoods.json",
+    "rows": 15,
+    "bytes": 5927,
+    "sha256": "0b5aa524a65985b1c999dfde60070f6b4ce887af88f693da3637d9a7459f39a9"
+  }
+]
